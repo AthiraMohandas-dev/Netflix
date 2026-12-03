@@ -9,9 +9,13 @@
   overflow-y: hidden;
 }
 .poster {
+  cursor: pointer;
   max-height: 250px;
   margin-right: 10px;
 }
 .posters::-webkit-scrollbar {
   display: none;
+}
+.poster:hover {
+  transform: scale(1.1);
 }

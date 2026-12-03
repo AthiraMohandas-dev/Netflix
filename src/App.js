@@ -8,7 +8,11 @@ function App() {
     <div className="App">
       <NavBar />
       <Banner />
-      <RowPost />
+      <RowPost title='Netflix Originals' />
+      <RowPost title='Action' isSmall />
+      <RowPost title='Comedy' isSmall />
+      <RowPost title='Horror' isSmall />
+      <RowPost title='Romance' isSmall />
     </div>
   );
 }
